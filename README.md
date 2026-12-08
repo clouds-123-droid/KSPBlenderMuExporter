@@ -171,7 +171,7 @@ MIT License
 
 ## Author
 
-Kerem
+KeremCitak (clouds-123-droid)
 
 ## Acknowledgements
 
